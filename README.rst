@@ -13,10 +13,6 @@ Robot Framework plugin for Kiwi TCMS
     :target: https://tcms.kiwitcms.org/plan/290/
     :alt: TP for kiwitcms/robotframework-plugin (master)
 
-.. image:: https://tidelift.com/badges/package/pypi/kiwitcms-robotframework-plugin
-    :target: https://tidelift.com/subscription/pkg/pypi-kiwitcms-robotframework-plugin?utm_source=pypi-kiwitcms-robotframework-plugin&utm_medium=github&utm_campaign=readme
-    :alt: Tidelift
-
 .. image:: https://img.shields.io/twitter/follow/KiwiTCMS.svg
     :target: https://twitter.com/KiwiTCMS
     :alt: Kiwi TCMS on Twitter
